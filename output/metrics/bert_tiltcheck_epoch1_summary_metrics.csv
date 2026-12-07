@@ -1,0 +1,2 @@
+run,test_text_sha256,rows,known_label_values,subset_accuracy,accuracy_micro,precision_micro,recall_micro,f1_micro,precision_macro,recall_macro,f1_macro,roc_auc_micro_known_values,roc_auc_macro
+bert_tiltcheck_epoch1,741912299f2f5dbfdb2f9eef765eaa1b38d9b26687617ded5d94ca7625e0faca,8343,16686,0.9995205561548604,0.9997602780774302,0.9998544395924308,0.9995634458672875,0.9997089215543589,0.9998588766581993,0.9995495495495496,0.999704101646046,0.9999998962068157,0.9999999400956912

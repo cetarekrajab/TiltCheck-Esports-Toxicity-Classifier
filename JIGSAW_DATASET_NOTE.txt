@@ -1,0 +1,21 @@
+JIGSAW INPUT REQUIREMENTS
+
+Use the Jigsaw Unintended Bias in Toxicity Classification train.csv. The scripts search recursively under:
+  data/jigsaw/
+The preferred location is data/jigsaw/train.csv; other files in that folder (all_data.csv, test files, annotation files)
+are ignored unless train.csv is missing.
+
+Required text column: comment_text
+Required label columns, kept under their original names:
+  target, severe_toxicity, obscene, identity_attack, insult, threat
+These columns are annotator-fraction scores (0..1). Preparation converts each to 0/1 with score >= 0.5 and keeps the names.
+Other columns (identity groups, sexual_explicit, annotator counts, ...) are not read.
+
+The Jigsaw component trains and predicts only those six labels. The clean rule is applied only in final combined prediction and is 1
+only when all six Jigsaw predictions plus tilt and griefing are 0.
+
+No Jigsaw dataset is downloaded or bundled. Add the file yourself, then run:
+  python scripts/01_eda.py
+  python scripts/02_prepare_data.py
+
+Reference: https://www.kaggle.com/c/jigsaw-unintended-bias-in-toxicity-classification/data

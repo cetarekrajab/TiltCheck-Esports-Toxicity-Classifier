@@ -1,0 +1,34 @@
+Exploratory Data Analysis (EDA) summary
+======================================
+
+Source: jigsaw
+File: train.csv
+Rows: 1,804,874
+Columns: ['target', 'comment_text', 'severe_toxicity', 'obscene', 'identity_attack', 'insult', 'threat']
+Missing cells: 3
+Duplicate text rows: 24,051
+Jigsaw label scores converted to 0/1 with cutoff 0.5 (column names unchanged); rows dropped for a missing/out-of-range score: 0
+Label counts: target=144,334 positive (8.0%), severe_toxicity=13 positive (0.0%), obscene=9,603 positive (0.5%), identity_attack=13,410 positive (0.7%), insult=106,534 positive (5.9%), threat=4,280 positive (0.2%)
+Missing cells (before text cleanup): 3
+Duplicate text rows: 24,051
+Empty text rows: 3
+Mean text length: 297.2 characters; median: 202.0
+Mean text length: 51.3 words; median: 35.0
+Charts saved under: C:\Users\Elios\OneDrive\Desktop\tiltcheck_project\output\eda_plots
+Clean by rule (all of ['target', 'severe_toxicity', 'obscene', 'identity_attack', 'insult', 'threat'] are 0): 1,656,911 rows (91.8%); at least one harmful label: 147,963
+
+Source: extracted
+File: extracted_data.csv
+Rows: 55,618
+Columns: ['text', 'clean', 'tilt', 'griefing']
+Missing cells: 0
+Duplicate text rows: 0
+Label counts: tilt=23,563 positive (42.4%), griefing=22,356 positive (40.2%)
+Missing cells (before text cleanup): 0
+Duplicate text rows: 0
+Empty text rows: 0
+Mean text length: 57.6 characters; median: 57.0
+Mean text length: 11.3 words; median: 11.0
+Charts saved under: C:\Users\Elios\OneDrive\Desktop\tiltcheck_project\output\eda_plots
+Clean by rule (all of ['tilt', 'griefing'] are 0): 12,472 rows (22.4%); at least one harmful label: 43,146
+The file's own 'clean' column is ignored; it contradicts the clean rule on 1,970 rows (clean=1 while a harmful label is 1).

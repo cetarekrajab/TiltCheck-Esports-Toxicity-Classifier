@@ -1,0 +1,8 @@
+column,missing_rows,missing_pct
+comment_text,3,0.00016621658908045657
+target,0,0.0
+severe_toxicity,0,0.0
+obscene,0,0.0
+identity_attack,0,0.0
+insult,0,0.0
+threat,0,0.0

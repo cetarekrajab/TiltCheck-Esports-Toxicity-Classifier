@@ -1,0 +1,13 @@
+label,class,mean_characters
+target,Negative (0),298.9397816372987
+target,Positive (1),277.61325120900136
+severe_toxicity,Negative (0),297.2345798374501
+severe_toxicity,Positive (1),261.15384615384613
+obscene,Negative (0),297.4105898218152
+obscene,Positive (1),264.280849734458
+identity_attack,Negative (0),297.23220673147773
+identity_attack,Positive (1),297.5166293810589
+insult,Negative (0),298.45623491173734
+insult,Positive (1),277.7548388307958
+threat,Negative (0),297.58334360772056
+threat,Positive (1),150.4002336448598

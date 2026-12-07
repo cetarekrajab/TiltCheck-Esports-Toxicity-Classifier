@@ -1,0 +1,7 @@
+label,tn,fp,fn,tp
+target,242885,6492,6730,15090
+severe_toxicity,271160,37,0,0
+obscene,268960,752,488,997
+identity_attack,267896,1277,975,1049
+insult,249595,5475,4396,11731
+threat,270168,400,308,321

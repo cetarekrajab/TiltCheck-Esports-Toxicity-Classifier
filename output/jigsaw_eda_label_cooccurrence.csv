@@ -1,0 +1,7 @@
+,target,severe_toxicity,obscene,identity_attack,insult,threat
+target,144334,13,9419,12427,104154,4171
+severe_toxicity,13,13,5,9,10,11
+obscene,9419,5,9603,298,5204,102
+identity_attack,12427,9,298,13410,4204,273
+insult,104154,10,5204,4204,106534,518
+threat,4171,11,102,273,518,4280

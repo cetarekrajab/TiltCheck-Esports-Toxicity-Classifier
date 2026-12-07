@@ -1,0 +1,7 @@
+dataset,split,rows,percentage,target_percentage,random_state,duplicate_texts_kept_in_same_split
+extracted,train,41713,74.9991,75.0,42,True
+extracted,validation,5562,10.0004,10.0,42,True
+extracted,test,8343,15.0005,15.0,42,True
+jigsaw,train,1353400,74.986,75.0,42,True
+jigsaw,validation,180274,9.9882,10.0,42,True
+jigsaw,test,271197,15.0258,15.0,42,True
